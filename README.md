@@ -1,21 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Smart-Expense-Tracker
+📱 Smart Expense Tracker
 
-# Run and deploy your AI Studio app
+A modern Android application developed to help users efficiently manage their daily income and expenses. The app provides an intuitive interface for tracking financial transactions, setting budgets, and analyzing spending habits through visual charts.
 
-This contains everything you need to run your app locally.
+✨ Features
+Add, Edit & Delete Income/Expense Records
+Expense Category Management
+Monthly Budget Tracking
+Smart Analytics & Reports
+Search & Filter Transactions
+Clean and User-Friendly Material Design UI
+Local Data Storage with SQLite Database
+🛠️ Technologies Used
+Java
+Android Studio
+XML
+SQLite Database
+Material Design
+MPAndroidChart
+📚 What I Learned
+Android Application Development
+SQLite Database Integration
+CRUD Operations
+UI/UX Design with Material Components
+Data Visualization using Charts
+Android Activity & Navigation Management
+🎯 Project Objective
 
-View your app in AI Studio: https://ai.studio/apps/0e6d1f8d-258e-414f-b6af-34cf42745fec
-
-## Run Locally
-
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
-
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+The goal of this project is to provide a simple, secure, and offline expense management solution that enables users to monitor their financial activities and make better budgeting decisions.
+<img width="720" height="1600" alt="smart expense" src="https://github.com/user-attachments/assets/04168cb0-38ef-4296-968d-d24514232eb3" />
