@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Green Colors -->
+    <color name="primary">#2E7D32</color> <!-- Medium Green -->
+    <color name="primary_dark">#1B5E20</color> <!-- Forest Green -->
+    <color name="primary_light">#E8F5E9</color> <!-- Light Mint/Green -->
+    <color name="accent">#4CAF50</color>
+    
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#0F172A</color> <!-- Slate 900 -->
+    <color name="background_light">#F8FAF8</color> <!-- Clean Gray-Mint Background -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color> <!-- Slate 900 -->
+    <color name="text_secondary">#64748B</color> <!-- Slate 500 -->
+    <color name="divider">#F1F5F9</color> <!-- Slate 100 -->
+    
+    <!-- Functional Colors -->
+    <color name="income_green">#2E7D32</color>
+    <color name="expense_red">#D32F2F</color>
+    <color name="balance_blue">#1976D2</color>
+    <color name="card_income_bg">#E8F5E9</color>
+    <color name="card_expense_bg">#FFEBEE</color>
+    <color name="card_balance_bg">#E3F2FD</color>
+    
+    <!-- Dark Mode Support -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_text_primary">#E0E0E0</color>
+    <color name="dark_text_secondary">#9E9E9E</color>
+</resources>
